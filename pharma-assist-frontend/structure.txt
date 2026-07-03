@@ -1,0 +1,122 @@
+.
+├── AGENTS.md
+├── app
+│   ├── admin
+│   │   ├── components
+│   │   │   ├── AdminDashboard.tsx
+│   │   │   ├── InvitationsSection.tsx
+│   │   │   ├── PharmaciesManagement.tsx
+│   │   │   ├── PharmaciesTable.tsx
+│   │   │   └── PharmacyFormDialog.tsx
+│   │   ├── contexts
+│   │   │   └── SidebarContext.tsx
+│   │   ├── layout
+│   │   │   ├── Header.tsx
+│   │   │   └── Sidebar.tsx
+│   │   ├── page.tsx
+│   │   └── types
+│   │       └── admin.types.ts
+│   ├── (auth)
+│   │   ├── login
+│   │   │   └── page.tsx
+│   │   └── signup
+│   │       └── page.tsx
+│   ├── chat
+│   │   └── page.tsx
+│   ├── dashboard
+│   │   └── page.tsx
+│   ├── favicon.ico
+│   ├── globals.css
+│   ├── layout.tsx
+│   ├── medicaments
+│   │   ├── [id]
+│   │   │   └── page.tsx
+│   │   └── id
+│   │       └── Page.tsx
+│   ├── page.tsx
+│   ├── pharmacien
+│   │   ├── components
+│   │   │   ├── PharmacienAvis.tsx
+│   │   │   ├── PharmacienDashboard.tsx
+│   │   │   ├── PharmacienEmployes.tsx
+│   │   │   ├── PharmacienHoraires.tsx
+│   │   │   └── PharmacienStocks.tsx
+│   │   ├── layout
+│   │   │   ├── Header.tsx
+│   │   │   └── Sidebar.tsx
+│   │   ├── page.tsx
+│   │   └── types
+│   │       └── pharmacien.types.ts
+│   ├── pharmacies
+│   │   ├── [id]
+│   │   │   └── page.tsx
+│   │   └── page.tsx
+│   ├── profile
+│   │   └── page.tsx
+│   └── register
+│       └── page.tsx
+├── CLAUDE.md
+├── components
+│   ├── admin
+│   │   ├── CreatePharmacyModal.tsx
+│   │   └── InvitationTable.tsx
+│   ├── chat
+│   │   └── ChatPanel.tsx
+│   ├── dashboard
+│   │   ├── MedicamentsContent.tsx
+│   │   ├── PharmaciesContent.tsx
+│   │   └── RappelsContent.tsx
+│   ├── home
+│   │   └── PharmaciesSection.tsx
+│   ├── layout
+│   │   ├── Footer.tsx
+│   │   ├── Header.tsx
+│   │   └── HeroSection.tsx
+│   ├── map
+│   │   ├── PharmaciesMap.tsx
+│   │   └── PharmaciesMapWithControls.tsx
+│   ├── pharmacies
+│   │   └── PharmaciesList.tsx
+│   └── ui
+│       ├── avatar.tsx
+│       ├── badge.tsx
+│       ├── button.tsx
+│       ├── card.tsx
+│       ├── dialog.tsx
+│       ├── dropdown-menu.tsx
+│       ├── input.tsx
+│       ├── label.tsx
+│       ├── select.tsx
+│       ├── slider.tsx
+│       ├── switch.tsx
+│       ├── table.tsx
+│       └── tabs.tsx
+├── components.json
+├── contexts
+│   └── AuthContext.tsx
+├── eslint.config.mjs
+├── lib
+│   ├── Firebase.ts
+│   ├── utils.ts
+│   └── ville.ts
+├── middleware.ts
+├── next.config.ts
+├── next-env.d.ts
+├── package.json
+├── package-lock.json
+├── postcss.config.mjs
+├── public
+│   ├── file.svg
+│   ├── globe.svg
+│   ├── images
+│   │   └── pharmacie-hero.jpeg
+│   ├── next.svg
+│   ├── vercel.svg
+│   └── window.svg
+├── README.md
+├── structure.txt
+├── tailwind.config.js
+├── touch
+└── tsconfig.json
+
+37 directories, 83 files

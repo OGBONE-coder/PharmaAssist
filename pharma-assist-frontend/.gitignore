@@ -1,0 +1,26 @@
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# Environnement
+.env
+.env.*
+
+# Firebase / Google Cloud
+serviceAccountKey.json
+*serviceAccount*.json
+
+# Flutter
+.dart_tool/
+build/
+
+# IntelliJ
+.idea/
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store

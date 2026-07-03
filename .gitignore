@@ -1,0 +1,26 @@
+# Node.js
+**/node_modules/
+
+# Next.js
+**/.next/
+out/
+
+# Variables d'environnement
+.env
+.env.*
+
+# Firebase / Google Cloud
+**/serviceAccountKey.json
+**/*serviceAccount*.json
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+
+# macOS
+.DS_Store
